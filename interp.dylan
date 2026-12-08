@@ -1,2 +1,1 @@
-
-format-out("Hello, world!\n");
+define method interp (expression :: <ExprC>, environment :: <list >) => value
