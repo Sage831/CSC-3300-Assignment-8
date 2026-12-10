@@ -68,3 +68,8 @@ define method interp (expression :: <ExprC>, environment :: <list>) => (result :
     end select;
 
     end method interp;
+
+
+assert(serialize(interp(make(<num-c>, num: 42), list())) = "42");
+assert(serialize(interp(make(<num-c>, num: -7), list())) = "-7");
+assert(serialize(interp(make(<str-c>, str: "hello"), list())) = "\"hello\"");
