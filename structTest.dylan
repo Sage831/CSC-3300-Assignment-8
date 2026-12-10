@@ -1,3 +1,5 @@
+Module: drmg4
+
 // The concrete syntax of the DRMG4 language with these additional features can be captured with the following EBNF:
 // ‹expr> ::= 
 //          | ‹num›
@@ -60,14 +62,14 @@ end class;
 
 define class <lam-c> (<expr-c>)
     slot args :: <symbol-vector>,
-        require-init-keyword: #"args";
+        required-init-keyword: #"args";
     slot body :: <expr-c>,
-        require-init-keyword: #"body";
+        required-init-keyword: #"body";
 end class;
 
 define class <app-c> (<expr-c>)
     slot func :: <expr-c>,
-        require-init-keyword: #"func";
+        required-init-keyword: #"func";
     slot args :: <expr-c-vector>,
-        require-init-keyword: #"args";
+        required-init-keyword: #"args";
 end class;
