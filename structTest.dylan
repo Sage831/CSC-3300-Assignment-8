@@ -6,10 +6,10 @@ Module: drmg4
 //          | ‹id›
 //          | ‹string›
 //          | { if ‹expr› ‹expr› ‹expr› }
-//          | { local [‹id› = ‹expr›]* do ‹expr› }
+//          | { local [‹id› = ‹expr›]* in ‹expr› }
 //          | { % ‹id›* -> ‹expr› }
 //          | { ‹expr› ‹expr›* }
-// ... where an id is not if, =, local, %, -> or do.
+// ... where an id is not if, =, local, %, -> or in.
 
 /*
     Some notes on the structure:
